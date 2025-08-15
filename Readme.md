@@ -1,92 +1,238 @@
-Q1. #Hooks
-    - useState
-    - useEffect
-    - useContext
-    - useMemo
-    - useCallback
-    - useRef
+# 🚀 Full-Stack Developer Interview Questions & Answers
 
-Q2. #HOC (Higer Order Component)
-    - What is HOC
-    - Why use it
-    - Where use it
-    - How to use it
-    Note: Very Importent of MAchine coding round
+This repository is a **curated collection** of interview questions and answers for **React.js, Node.js, MongoDB, and General Web Development concepts**.  
+It is designed for developers preparing for **technical interviews, machine coding rounds, and system design discussions**.
 
-Q3. #Life Cycle Methods of Components (*)
-    - Call Components
-    - Explain 3 Phase very briefly
-        -> Mounting
-        -> Did Mounting
-        -> Update Mounting
+---
 
-Q4. #State Management (All About Data)
-    - state/Props
-    - Prop Drilling
-    - Context (*)
+## Table of Contents
 
-Q5. #Redux/Zustand
-    - How to use it
-    - Why we use it
-    - where and when use it
-    - Know about RTK(Redux toolkit)
+1. [React Hooks](#react-hooks)
+2. [Higher Order Components (HOC)](#higher-order-components-hoc)
+3. [Lifecycle Methods](#lifecycle-methods)
+4. [State Management](#state-management)
+5. [Redux / Zustand](#redux--zustand)
+6. [Custom Hooks](#custom-hooks)
+7. [Lazy Loading](#lazy-loading)
+8. [Virtual DOM](#virtual-dom)
+9. [SSR vs CSR](#ssr-vs-csr)
+10. [Routing & RBAC](#routing--rbac)
+11. [Testing](#testing)
+12. [Async Tasks](#async-tasks)
+13. [Reusability, Modularity & Testability](#reusability-modularity--testability)
+14. [Performance Optimization](#performance-optimization)
+15. [Styling](#styling)
+16. [Accessibility](#accessibility)
+17. [Scalability](#scalability)
+18. [MongoDB Questions](#mongodb-questions)
+19. [Node.js Questions](#nodejs-questions)
+20. [React.js Questions](#reactjs-questions)
 
-Q6. #Custom Hooks (Code *)
-    - When to use it
-    - Why to use it 
-    - How to use it (How means code)
+---
 
-Q7. #Lazy Loading (*)
-    - Code Spliting
-    - Code Chunking
-    - Suspense
+## React Hooks
 
-Q8. #Virtual Dom
-    - Reconciliation algorithm
-    - React Fiber
-    - Renders
-    - Diffic algorithm
-    - How Renders Work
+- `useState`
+- `useEffect`
+- `useContext`
+- `useMemo`
+- `useCallback`
+- `useRef`
 
-Q9. SSR and CSR
-    - What is SSR and CSR
-    - Differnce between
-    - Seo Perpose
+**Includes:** Explanation, syntax, and code examples for each hook.
 
-Q10. #Routing (RBAC) Role Base Access Controler
-    - react.router
-    - ProtectedRoutes
-    - Query params?
-    - Dynamic Routed
+---
 
-Q11. #Testing
-    - Unit testing
-    - React Testing
+## Higher Order Components (HOC)
 
-Q12. #Async Task (Know about useEffect in depth)
-    - Api Calls
-    - Events
-    - Promises
+- What is HOC
+- Why and where to use it
+- Machine coding round importance
+- Implementation examples
 
-Q13. #Reusability Modularity Testability (*)
-    - Readable 
-    - Coding Practise
+---
 
-Q14. #Performance (*)
-    - user shimer pkg for skeleton
-    - Lazy loading
-    - Asset (Img)
-    - js (opt) css (opt)
-    - Write optimised Code
-    - Bunlers
-    - Cday/server
+## Lifecycle Methods
 
-Q15. #Styling
-    - Tailwind CSS
-    = stylex - By facebook
-    - Bootstrap/Material UI
-    - Ant Ui
-    - css/ scss
+- Class component lifecycle phases:
+  - Mounting
+  - Updating
+  - Unmounting
+- Explanation of `componentDidMount`, `componentDidUpdate`, `componentWillUnmount`
+- Comparison with hooks (`useEffect`)
 
-Q16. #Accesseblity
-Q17. #scalibilty
+---
+
+## State Management
+
+- `state` vs `props`
+- Prop drilling
+- Context API
+- When to use global state
+
+---
+
+## Redux / Zustand
+
+- Why use state management libraries
+- Redux Toolkit (RTK) basics
+- Store, Actions, Reducers
+- Zustand for lightweight state management
+
+---
+
+## Custom Hooks
+
+- When and why to create custom hooks
+- Code examples
+
+---
+
+## Lazy Loading
+
+- Code splitting
+- Code chunking
+- `React.Suspense` usage
+
+---
+
+## Virtual DOM
+
+- Reconciliation algorithm
+- React Fiber architecture
+- Diffing algorithm
+- How React renders work
+
+---
+
+## SSR vs CSR
+
+- Definitions
+- Differences
+- SEO impact
+
+---
+
+## Routing & RBAC
+
+- `react-router`
+- Protected routes
+- Query parameters
+- Dynamic routing
+
+---
+
+## Testing
+
+- Unit testing basics
+- React Testing Library usage
+
+---
+
+## Async Tasks
+
+- API calls in React
+- Event handling
+- Promises & async/await
+
+---
+
+## Reusability, Modularity & Testability
+
+- Writing readable code
+- Coding best practices
+
+---
+
+## Performance Optimization
+
+- Skeleton UI (`shimmer` package)
+- Lazy loading
+- Image optimization
+- Minifying JS/CSS
+- Using bundlers
+
+---
+
+## Styling
+
+- Tailwind CSS
+- StyleX (by Facebook)
+- Bootstrap / Material UI / Ant Design
+- SCSS
+
+---
+
+## Accessibility
+
+- ARIA roles
+- Semantic HTML
+- Keyboard navigation support
+
+---
+
+## Scalability
+
+- Folder structure
+- Code splitting
+- Component modularity
+
+---
+
+## MongoDB Questions
+
+- Differences from relational DBs
+- Document & Collection
+- Joins in MongoDB
+- Sharding
+- Indexing
+- Replica sets
+- remove() vs drop()
+
+---
+
+## Node.js Questions
+
+- What is Node.js
+- Event loop
+- NPM vs Yarn
+- Callback hell
+- Streams & Buffers
+- Middleware
+- JWT Authentication
+- REST API creation
+- Libuv
+- Clustering
+
+---
+
+## React.js Questions
+
+- Features of React
+- Controlled vs uncontrolled components
+- Alternative to CRA
+- Keys in React
+- Prop drilling & avoidance
+- Lifecycle methods
+- Passing data between components
+- Lazy loading
+- Connecting frontend with backend
+
+---
+
+## Disclaimer
+
+This repository is for **learning purposes**. Real interview questions may vary depending on the company, role, and experience level.
+
+---
+
+## Contribution
+
+Want to improve this repo?
+
+1. Fork the repo
+2. Create a new branch
+3. Make your changes
+4. Submit a Pull Request
+
+---
